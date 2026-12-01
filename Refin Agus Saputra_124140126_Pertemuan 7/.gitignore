@@ -1,0 +1,44 @@
+# Virtual environment
+venv/
+.venv/
+env/
+ENV/
+
+# Environment variables (JANGAN diunggah)
+.env
+.env.*
+!.env.example
+
+# Database lokal
+*.sqlite
+*.sqlite3
+*.db
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Node / frontend React (bila ada)
+node_modules/
+dist/
+build/
+
+# Packaging
+*.egg-info/
+.eggs/
+build/
+dist/
+
+# Testing / tooling
+.pytest_cache/
+.coverage
+htmlcov/
+*.log
+
+# Editor / OS
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
