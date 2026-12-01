@@ -349,12 +349,32 @@ sesuai kebutuhan. Folder `node_modules/` dan `dist/` sudah tercantum pada
 
 ## Screenshot Bukti
 
-Screenshot tersedia di folder [`screenshot/`](screenshot/):
+### 1. Migrasi Database dengan Alembic
 
-1. `01_migrasi.png` — hasil `alembic upgrade head` + `alembic current`.
-2. `02_seeding.png` — hasil seeding data contoh.
-3. `03_pytest.png` — hasil `pytest` (seluruh test lulus).
-4. `04_api_curl.png` — pengujian endpoint dengan `curl`.
+Menampilkan proses `alembic downgrade base`, `alembic upgrade head`,
+`alembic current`, dan `alembic history`.
+
+![Migrasi database Alembic](screenshot/01_migrasi.png)
+
+### 2. Seeding Data Awal
+
+Menampilkan hasil seeding 3 kategori dan 4 produk, beserta isi tabel
+`category` dan `product`.
+
+![Seeding data awal](screenshot/02_seeding.png)
+
+### 3. Unit Test dengan pytest
+
+Menampilkan seluruh 14 test CRUD Category & Product yang lulus.
+
+![Hasil pytest](screenshot/03_pytest.png)
+
+### 4. Pengujian Endpoint REST API
+
+Menampilkan pengujian endpoint nyata dengan `curl`: Create, Read, Update,
+Delete, validasi (400), dan data tidak ditemukan (404).
+
+![Pengujian endpoint REST API](screenshot/04_api_curl.png)
 
 ## Berkas yang Tidak Diunggah
 
